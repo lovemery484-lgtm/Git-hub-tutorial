@@ -1,0 +1,64 @@
+
+    .video-author {
+font-size: 14px;
+color:  rgb(77, 77, 77);
+margin-top: 0px;
+margin-bottom: 20px;
+}
+    p{
+       margin-bottom: 0px;
+       margin-top: 0px;
+    font-family: reboto;
+    }
+    .vido-title{
+      
+      font-weight:bold ;
+      font-size: 18px;
+      width: 300px;
+      line-height: 24px; 
+       margin-bottom: 9px;
+       margin-top: 0px;
+       margin-left: 0px;
+       margin-right: 0px;
+    }
+    .video-status{
+
+      font-size: 14px;
+      color: rgb(96, 96, 96);
+      margin-bottom: 20px;
+      margin-top: 0px;
+    }
+
+.video-discribe {
+line-height: 22px;
+width: 340px;
+margin-bottom: 100px;
+
+}
+.apple-text{
+  margin-bottom: 50px;
+  font-size: 14px;
+  background-color: rgb(227, 65, 64);
+ color: white;
+ text-align:center;
+ padding-top: 15px;
+ padding-bottom: 18px;
+ padding-left: 0px;
+ padding-right: 180px;
+ margin-left: 10px;
+ margin-right: 15px;
+ <!-- text-decoration: underline; -->
+}
+.span{
+  color:  rgb(227, 65, 64);;
+margin-left: 12px;
+}
+  .span:hover{
+text-decoration: underline;
+}
+.shop-link{
+  cursor: pointer;
+}
+.shop-link:hover{
+text-decoration: underline;
+}
