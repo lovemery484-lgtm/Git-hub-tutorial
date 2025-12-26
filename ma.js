@@ -60,6 +60,14 @@ calculateArea(){
 return this.width*this.height;
 }
 }
+class square extends Shape{
+constructor(length){
+super();
+this.length=length;
+}
+calculateArea(){
+return this.length*this.length;
+}}
 class circle extends Shape{
 constructor(radius){
 super();
@@ -68,6 +76,6 @@ this.radius=radius;
 calculateArea(){
 return Math.PI*this.radius*this.radius;}
 }
-const shapes=[new Rectangle(6,30),new circle(8)];
+const shapes=[new Rectangle(6,30),new circle(8),new square(45)];
 shapes.forEach(Shape=>console.log(Shape.calculateArea()));
 
