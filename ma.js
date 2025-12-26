@@ -78,4 +78,5 @@ return Math.PI*this.radius*this.radius;}
 }
 const shapes=[new Rectangle(6,30),new circle(8),new square(45)];
 shapes.forEach(Shape=>console.log(Shape.calculateArea()));
+shapes.forEach(Shape=>console.log(Shape.calculateArea()));
 

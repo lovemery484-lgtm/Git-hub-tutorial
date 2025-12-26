@@ -6,6 +6,7 @@ headers[0].style.left="0";
 headers[0].style.fontFamily="Arial, sans-serif";
 headers[0].style.backgroundColor="#190cd1ff";
 headers[0].style.display="flex";
+headers[0].style.Top='0';
 headers[0].style.flexdirection="column";
 headers[0].style.justifyContent="space-between";
 headers[0].style.padding="0 20px";
